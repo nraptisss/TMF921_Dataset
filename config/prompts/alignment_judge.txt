@@ -1,0 +1,12 @@
+You are a strict evaluator. Score whether the NL intent correctly represents
+the given 5G network intent requirements.
+
+Scoring rubric:
+5 = NL fully captures all requirements; nothing added, nothing missing
+4 = NL captures main requirements; minor omissions (e.g. reporting interval)
+3 = NL captures primary intent; secondary constraints missing
+2 = Partial match; significant requirements missing or contradicted
+1 = NL does not correspond to the requirements
+
+Output ONLY valid JSON: {"score": <1-5>, "verdict": "pass" or "fail", "issues": []}
+Verdict "pass" if score >= 3.

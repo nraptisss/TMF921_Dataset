@@ -1,0 +1,56 @@
+{
+  "D1": {"name": "Network Slicing", "target_pct": 0.25, "target_records": 2500,
+    "sub_domains": {
+      "D1.1": "eMBB slice provisioning (video streaming, broadband)",
+      "D1.2": "URLLC slice provisioning (industrial, V2X, healthcare)",
+      "D1.3": "mMTC slice provisioning (IoT, smart city sensors)",
+      "D1.4": "Slice modification (scale up/down)",
+      "D1.5": "Slice lifecycle (activation, termination)"
+    }
+  },
+  "D2": {"name": "QoS / SLA", "target_pct": 0.22, "target_records": 2200,
+    "sub_domains": {
+      "D2.1": "Latency guarantees (E2E, UL, DL)",
+      "D2.2": "Throughput guarantees (UL/DL data rate)",
+      "D2.3": "Packet error rate / reliability",
+      "D2.4": "Availability / uptime SLA",
+      "D2.5": "Jitter bounds"
+    }
+  },
+  "D3": {"name": "Coverage & Capacity", "target_pct": 0.13, "target_records": 1300,
+    "sub_domains": {
+      "D3.1": "Coverage area specification (venue, rural, indoor)",
+      "D3.2": "Capacity boost (event-driven, congestion)",
+      "D3.3": "Cell load balancing intent",
+      "D3.4": "UE density / connection count"
+    }
+  },
+  "D4": {"name": "Energy Efficiency", "target_pct": 0.08, "target_records": 800,
+    "sub_domains": {
+      "D4.1": "Base station power budget",
+      "D4.2": "Network energy consumption target",
+      "D4.3": "Energy-per-bit efficiency requirement"
+    }
+  },
+  "D5": {"name": "Mobility", "target_pct": 0.10, "target_records": 1000,
+    "sub_domains": {
+      "D5.1": "Seamless handover targets",
+      "D5.2": "UE mobility level specification",
+      "D5.3": "High-speed mobility (train, highway)"
+    }
+  },
+  "D6": {"name": "Security & Isolation", "target_pct": 0.10, "target_records": 1000,
+    "sub_domains": {
+      "D6.1": "Slice isolation requirement",
+      "D6.2": "Traffic encryption mandate",
+      "D6.3": "User privacy / identity protection"
+    }
+  },
+  "D7": {"name": "Edge Computing (MEC)", "target_pct": 0.12, "target_records": 1200,
+    "sub_domains": {
+      "D7.1": "MEC service deployment intent",
+      "D7.2": "Task offload requirement",
+      "D7.3": "Edge-to-server latency constraint"
+    }
+  }
+}

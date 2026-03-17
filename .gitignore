@@ -1,0 +1,23 @@
+# Environment
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+
+# Llama.cpp and Models
+llama.cpp/
+models/
+
+# Logs
+*.log
+find_output.txt
+
+# Intermediate Data
+augmented/
+validated/
+templates/generation_metadata.json
+
+# Keep gold seeds and final dataset
+!seeds/gold_seeds.jsonl
+!dataset/
+!analysis/

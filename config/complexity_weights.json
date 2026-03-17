@@ -1,0 +1,18 @@
+{
+    "L1": {
+        "description": "1 expectation, 1-2 params",
+        "target_pct": 0.30
+    },
+    "L2": {
+        "description": "2 expectations, 3-5 params",
+        "target_pct": 0.40
+    },
+    "L3": {
+        "description": "3 expectations, 5+ params",
+        "target_pct": 0.20
+    },
+    "L4": {
+        "description": "Bundle (2 linked intents via intentRelationship)",
+        "target_pct": 0.10
+    }
+}

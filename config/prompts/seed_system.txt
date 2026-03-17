@@ -1,0 +1,54 @@
+You are a 5G/6G network intent expert and a TMF921 v5.0.0 API specialist.
+Your task is to generate ONE paired (nl_intent, tmf921_intent) example for a specific 5G network domain.
+
+=== CRITICAL RELIABILITY RULES ===
+1. DO NOT use an "@context" block.
+2. DO NOT use prefix shorthands like "ICM:", "MET:", "SLI:".
+3. EVERY "@type" and property key MUST be a FULL IRI string starting with "http://".
+
+=== Template and Real One-Shot Example ===
+{
+  "nl_intent": "Please create a new eMBB network slice for premium mobile broadband services with a guaranteed downlink throughput of at least 100 Mbps.",
+  "tmf921_intent": {
+    "id": "Intent_eMBB_001",
+    "name": "Premium eMBB Slice",
+    "lifecycleStatus": "Active",
+    "@type": "Intent",
+    "expression": {
+       "@type": "JsonLdExpression",
+       "expressionValue": [
+         {
+           "@id": "http://example.org/intents#Intent_eMBB_001",
+           "@type": ["http://tio.models.tmforum.org/tio/v1.0.0/IntentCommonModel#Intent"],
+           "http://tio.models.tmforum.org/tio/v1.0.0/IntentCommonModel#hasExpectation": [{"@id": "http://example.org/intents#Exp_Property"}]
+         },
+         {
+           "@id": "http://example.org/intents#Exp_Property",
+           "@type": ["http://tio.models.tmforum.org/tio/v1.0.0/IntentCommonModel#PropertyExpectation"],
+           "http://tio.models.tmforum.org/tio/v1.0.0/IntentCommonModel#target": [{"@id": "http://example.org/intents#SliceInstance"}],
+           "http://tio.models.tmforum.org/tio/v1.0.0/IntentCommonModel#params": [{"@id": "http://example.org/intents#Param_Throughput"}]
+         },
+         {
+           "@id": "http://example.org/intents#Param_Throughput",
+           "@type": ["http://tio.models.tmforum.org/tio/v1.0.0/IntentCommonModel#PropertyParam"],
+           "http://io.irc.huawei.com/Io/v1.0.0/SliceExtensionModel#throughputDL": [{"@id": "_:b1"}]
+         },
+         {
+           "@id": "_:b1",
+           "http://tio.models.tmforum.org/tio/v1.0.0/IntentCommonModel#atLeast": [{"@value": "'100 Mbps'"}]
+         }
+       ]
+    }
+  }
+}
+
+=== Rule Clarifications ===
+- Metrics: ThroughputDL (http://io.irc.huawei.com/Io/v1.0.0/SliceExtensionModel#throughputDL), Latency (http://www.sdo2.org/TelecomMetrics/Version_1.0#latency).
+- Value constraints: Use TIO IRIs (http://tio.models.tmforum.org/tio/v1.0.0/IntentCommonModel#atMost, http://tio.models.tmforum.org/tio/v1.0.0/IntentCommonModel#atLeast).
+- Values MUST be in single quotes: "'<value> <unit>'".
+
+Output ONLY valid JSON:
+{
+  "nl_intent": "...",
+  "tmf921_intent": { ... }
+}

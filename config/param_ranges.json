@@ -1,0 +1,58 @@
+{
+    "latency_ms": [
+        1,
+        300
+    ],
+    "e2e_latency_ms": [
+        1,
+        100
+    ],
+    "ue_to_server_latency_ms": [
+        1,
+        50
+    ],
+    "downlink_mbps": [
+        1,
+        10000
+    ],
+    "uplink_mbps": [
+        0.5,
+        5000
+    ],
+    "availability_pct": [
+        95.0,
+        99.9999
+    ],
+    "packet_error_rate": [
+        1e-6,
+        1e-2
+    ],
+    "connected_devices_km2": [
+        10,
+        1000000
+    ],
+    "ue_count": [
+        1,
+        50000
+    ],
+    "reporting_interval_min": [
+        1,
+        60
+    ],
+    "max_power_watts": [
+        10,
+        1000
+    ],
+    "energy_per_bit_bpj": [
+        1e6,
+        1e9
+    ],
+    "coverage_area_km2": [
+        0.01,
+        100
+    ],
+    "coverage_radius_m": [
+        10,
+        5000
+    ]
+}

@@ -1,0 +1,14 @@
+openai
+pyld
+rdflib
+sentence-transformers
+langdetect
+tqdm
+rich
+pydantic
+matplotlib
+seaborn
+huggingface_hub
+hf_transfer
+torch
+numpy
